@@ -26,3 +26,18 @@ Or it may be better to rebase on specific release tag at upstream like 0.92.
 - git wildcard in app.src
 - dialyzer thingie
 - chat bot notification (to be removed, as chat bot is no longer active)
+
+
+# Important tags
+
+## 0.92-basho1
+
+The first version of new basho develop branch. This is massemanet/eper 0.92.0 + some Basho flavors.
+
+## 0.78
+
+The last version of `old-basho-develop` branch. This is included in Riak 2.0 and 2.1. Riak CS 1.5 and 2.0.
+
+## Others
+
+0.xx and 0.xx.0 (except 0.78) is all tagged at upstream repository.
